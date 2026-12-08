@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GUL NURI — Nafis va premium gullar do‘koni. Atirgullar, lolalar, pionlar, orxideyalar, liliyalar va mualliflik guldastalari." />
+  <title>GUL NURI — Nafis va Premium Gul Do‘koni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand-logo" aria-label="GUL NURI bosh sahifa">
+        <span class="brand-mark"><i class="fa-solid fa-spa"></i></span>
+        <span class="brand-text">
+          <strong>GUL NURI</strong>
+          <small>Boutique Floristry</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Asosiy menyu">
+        <a href="#home" class="nav-link active">Bosh sahifa</a>
+        <a href="#catalog" class="nav-link">Gullar</a>
+        <a href="#categories" class="nav-link">Kategoriyalar</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-outline-sm" id="openRegisterBtn">
+          <i class="fa-regular fa-user"></i>
+          <span>Ro‘yxatdan o‘tish</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Savatchani ochish">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>Savatcha</span>
+          <span class="cart-badge" id="cartCountBadge">0</span>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Menyuni ochish" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="#home" class="brand-logo mobile-logo">
+        <span class="brand-mark"><i class="fa-solid fa-spa"></i></span>
+        <span class="brand-text">
+          <strong>GUL NURI</strong>
+          <small>Boutique Floristry</small>
+        </span>
+      </a>
+      <button type="button" class="icon-close-btn" id="closeDrawerBtn" aria-label="Menyuni yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="mobile-drawer-links">
+      <a href="#home" class="mobile-nav-link">Bosh sahifa</a>
+      <a href="#catalog" class="mobile-nav-link">Gullar</a>
+      <a href="#categories" class="mobile-nav-link">Kategoriyalar</a>
+      <a href="#about" class="mobile-nav-link">Biz haqimizda</a>
+      <a href="#contact" class="mobile-nav-link">Aloqa</a>
+    </div>
+    <div class="mobile-drawer-footer">
+      <button type="button" class="btn-primary w-full" id="mobileRegisterBtn">
+        <i class="fa-regular fa-user"></i> Ro‘yxatdan o‘tish
+      </button>
+      <button type="button" class="btn-secondary w-full" id="mobileCartBtn">
+        <i class="fa-solid fa-bag-shopping"></i> Savatchani ko‘rish (<span id="mobileCartCount">0</span>)
+      </button>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content reveal">
+        <div class="promo-banner" role="status">
+          <span class="promo-pill"><i class="fa-solid fa-sparkles"></i> Yangi mavsum</span>
+          <span class="promo-text">Har bir buyurtmaga nafis tabriknoma va tezkor yetkazib berish bepul!</span>
+        </div>
+
+        <h1 class="hero-title">
+          Gullar bilan <span class="gradient-text">hislaringizni</span> ifoda eting
+        </h1>
+
+        <p class="hero-desc">
+          GUL NURI — har bir gulbargida mehr, nafislik va bayramona ruh mujassam bo‘lgan butik gul do‘koni. Eng saralangan atirgullar, lolalar, pionlar va mualliflik guldastalarini yaqinlaringizga ulashing.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#catalog" class="btn-primary btn-lg">
+            <span>Gullarni ko‘rish</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button type="button" class="btn-soft btn-lg" id="heroRegisterBtn">
+            <i class="fa-regular fa-heart"></i>
+            <span>A’zo bo‘lish</span>
+          </button>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <strong>45+</strong>
+            <span>Turdagi gul va guldasta</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>60 daq</strong>
+            <span>O‘rtacha yetkazish</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <strong>100%</strong>
+            <span>Yangi va saralangan</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Showcase & Carousel Slider -->
+      <div class="hero-showcase reveal">
+        <div class="hero-main-frame">
+          <img
+            src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=1000&q=80"
+            alt="GUL NURI nafis guldastasi"
+            class="hero-main-img"
+            data-fallback="rose"
+          />
+          <div class="floating-badge badge-top">
+            <i class="fa-solid fa-crown"></i>
+            <span>Premium tanlov</span>
+          </div>
+          <div class="floating-badge badge-bottom">
+            <i class="fa-solid fa-seedling"></i>
+            <span>Kundalik yangi yetkazma</span>
+          </div>
+        </div>
+
+        <!-- Interactive Carousel Slider -->
+        <div class="carousel-card" id="featuredCarousel" aria-label="Maxsus gullar karuseli">
+          <div class="carousel-header">
+            <span class="carousel-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Hafta xitlari</span>
+            <div class="carousel-controls">
+              <button type="button" class="carousel-btn" id="prevSlideBtn" aria-label="Oldingi gul">
+                <i class="fa-solid fa-chevron-left"></i>
+              </button>
+              <button type="button" class="carousel-btn" id="nextSlideBtn" aria-label="Keyingi gul">
+                <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="carousel-viewport" id="carouselViewport">
+            <div class="carousel-track" id="carouselTrack"></div>
+          </div>
+
+          <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Slayd indikatorlari"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section section-pad" id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Kategoriyalar</span>
+        <h2 class="section-title">Har bir kayfiyatga mos <span class="gradient-text">gul olami</span></h2>
+        <p class="section-subtitle">
+          9 ta maxsus kategoriya bo‘yicha saralangan nafis gullar va mualliflik guldastalaridan o‘zingizga yoqqanini tanlang.
+        </p>
+      </div>
+
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <section class="catalog-section section-pad" id="catalog">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Gullar katalogi</span>
+        <h2 class="section-title">Nafis <span class="gradient-text">gullar va guldastalar</span></h2>
+        <p class="section-subtitle">
+          45 xil sara gul va guldastalar orasidan qidiring, kategoriya bo‘yicha ajrating yoki narx bo‘yicha saralang.
+        </p>
+      </div>
+
+      <!-- Search, Filter & Sort Toolbar -->
+      <div class="catalog-toolbar reveal">
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Gul nomini yozing (masalan: Atirgul, Lola, Pion, Orxideya)..."
+            aria-label="Gul nomi orqali qidirish"
+          />
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" aria-label="Qidiruvni tozalash" title="Tozalash">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="filter-sort-group">
+          <div class="select-wrapper">
+            <i class="fa-solid fa-layer-group"></i>
+            <select id="categoryFilter" aria-label="Kategoriya bo‘yicha filtrlash">
+              <option value="all">Barcha kategoriyalar</option>
+            </select>
+          </div>
+
+          <div class="select-wrapper">
+            <i class="fa-solid fa-arrow-down-wide-short"></i>
+            <select id="priceSort" aria-label="Narx bo‘yicha saralash">
+              <option value="default">Tartiblash: Standart</option>
+              <option value="price-asc">Narx: Arzondan qimmatga</option>
+              <option value="price-desc">Narx: Qimmatdan arzonga</option>
+              <option value="name-asc">Nomi: A – Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Chips Bar -->
+      <div class="category-pills" id="categoryPills" role="tablist" aria-label="Tezkor kategoriyalar"></div>
+
+      <!-- Results Meta -->
+      <div class="catalog-meta">
+        <p id="resultsCountText">Jami <strong>0</strong> ta gul topildi</p>
+        <button type="button" class="btn-link" id="resetFiltersBtn">
+          <i class="fa-solid fa-rotate-left"></i> Filtrlarni tiklash
+        </button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid"></div>
+
+      <!-- Empty State -->
+      <div class="empty-state hidden" id="emptyCatalogState">
+        <div class="empty-icon"><i class="fa-solid fa-seedling"></i></div>
+        <h3>Afsuski, bunday gul topilmadi</h3>
+        <p>Boshqa kalit so‘z bilan qidirib ko‘ring yoki filtrlarni tiklang.</p>
+        <button type="button" class="btn-primary" id="emptyResetBtn">Barcha gullarni ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section section-pad" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-card">
+          <img
+            src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=900&q=80"
+            alt="GUL NURI florist studiyasi"
+            data-fallback="peony"
+          />
+        </div>
+        <div class="about-quote-card">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>Har bir guldasta — bu aytilmagan iliq so‘zlar va samimiy tuyg‘ularning gulbarglardagi ifodasidir.</p>
+          <span>— GUL NURI jamoasi</span>
+        </div>
+      </div>
+
+      <div class="about-content reveal">
+        <span class="section-eyebrow">Biz haqimizda</span>
+        <h2 class="section-title">Nafislik va <span class="gradient-text">ishonch</span> uyg‘unligi</h2>
+        <p class="about-lead">
+          <strong>GUL NURI</strong> — har bir bayram, tug‘ilgan kun, nikoh oqshomi yoki oddiy bir kundagi kutilmagan quvonchni yanada yorqinlashtiruvchi zamonaviy gul do‘koni.
+        </p>
+        <p class="about-text">
+          Biz eng yangi, sog‘lom va chiroyli gullarni maxsus harorat nazorati ostida saqlaymiz. Tajribali floristlarimiz har bir guldastani qo‘lda, rang uyg‘unligi va kompozitsiya muvozanatiga alohida e’tibor qaratgan holda tayyorlaydilar.
+        </p>
+
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            <div>
+              <h4>Tezkor va ehtiyotkor yetkazish</h4>
+              <p>Gullar maxsus himoya qadoqda, yangi holatda manzilga yetkaziladi.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+            <div>
+              <h4>Yuqori sifat kafolati</h4>
+              <p>Faqat saralangan gullar va nafis qog‘oz, lenta hamda qutilar.</p>
+            </div>
+          </div>
+          <div class="about-feature">
+            <div class="feature-icon"><i class="fa-solid fa-gift"></i></div>
+            <div>
+              <h4>Maxsus sovg‘a bezagi</h4>
+              <p>Tabriknoma, atirgul barglari va individual dizayn xizmati.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section section-pad" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-eyebrow">Aloqa</span>
+        <h2 class="section-title">Biz bilan <span class="gradient-text">bog‘laning</span></h2>
+        <p class="section-subtitle">
+          Buyurtma berish, maxsus guldasta tayyorlash yoki hamkorlik bo‘yicha savollaringiz bormi? Biz har doim aloqadamiz.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-cards reveal">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <div>
+              <h4>Telefon raqami</h4>
+              <a href="tel:+998901234567">+998 90 123 45 67</a>
+              <small>Har kuni 08:00 – 23:00</small>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-brands fa-telegram"></i></div>
+            <div>
+              <h4>Telegram</h4>
+              <a href="https://t.me/gul_nuri_uz" target="_blank" rel="noopener noreferrer">@gul_nuri_uz</a>
+              <small>Tezkor buyurtma va maslahat</small>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://instagram.com/gul_nuri_uz" target="_blank" rel="noopener noreferrer">@gul_nuri_uz</a>
+              <small>Yangi guldastalar va fotolavhalar</small>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Manzil</h4>
+              <p>Andijon shahri, Bobur shoh ko‘chasi, 42-uy</p>
+              <small>GUL NURI Gul Studiyasi</small>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form-card reveal" id="contactForm" novalidate>
+          <h3>Xabar yuborish</h3>
+          <p>Ismingiz, aloqa ma’lumotlaringiz va xabaringizni qoldiring.</p>
+
+          <div class="form-group">
+            <label for="contactName">Ismingiz</label>
+            <input type="text" id="contactName" name="name" placeholder="Masalan: Madina Karimova" required />
+            <small class="error-msg" id="contactNameError"></small>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactPhone">Telefon raqami</label>
+              <input type="tel" id="contactPhone" name="phone" placeholder="+998 90 123 45 67" required />
+              <small class="error-msg" id="contactPhoneError"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail">Elektron pochta</label>
+              <input type="email" id="contactEmail" name="email" placeholder="namuna@mail.uz" required />
+              <small class="error-msg" id="contactEmailError"></small>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Xabaringiz</label>
+            <textarea id="contactMessage" name="message" rows="4" placeholder="Qanday gul yoki guldasta haqida ma’lumot olmoqchisiz?" required></textarea>
+            <small class="error-msg" id="contactMessageError"></small>
+          </div>
+
+          <button type="submit" class="btn-primary w-full">
+            <i class="fa-regular fa-paper-plane"></i>
+            <span>Xabarni yuborish</span>
+          </button>
+
+          <div class="form-success-box hidden" id="contactSuccessBox">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog‘lanamiz.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo">
+            <span class="brand-mark"><i class="fa-solid fa-spa"></i></span>
+            <span class="brand-text">
+              <strong>GUL NURI</strong>
+              <small>Boutique Floristry</small>
+            </span>
+          </a>
+          <p>
+            Har bir gulbargida nafislik, muhabbat va bayramona kayfiyat mujassam bo‘lgan GUL NURI gul do‘koni.
+          </p>
+          <div class="social-links">
+            <a href="https://t.me/gul_nuri_uz" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+              <i class="fa-brands fa-telegram"></i>
+            </a>
+            <a href="https://instagram.com/gul_nuri_uz" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sayt bo‘limlari</h4>
+          <ul>
+            <li><a href="#home">Bosh sahifa</a></li>
+            <li><a href="#catalog">Gullar</a></li>
+            <li><a href="#categories">Kategoriyalar</a></li>
+            <li><a href="#about">Biz haqimizda</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Mashhur kategoriyalar</h4>
+          <ul>
+            <li><a href="#catalog" data-quick-cat="Atirgullar">Atirgullar</a></li>
+            <li><a href="#catalog" data-quick-cat="Lolalar">Lolalar</a></li>
+            <li><a href="#catalog" data-quick-cat="Pionlar">Pionlar</a></li>
+            <li><a href="#catalog" data-quick-cat="Orxideyalar">Orxideyalar</a></li>
+            <li><a href="#catalog" data-quick-cat="Premium guldastalar">Premium guldastalar</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tezkor amallar</h4>
+          <ul>
+            <li><button type="button" class="footer-action-btn" id="footerRegisterBtn">Ro‘yxatdan o‘tish</button></li>
+            <li><button type="button" class="footer-action-btn" id="footerCartBtn">Savatchani ochish</button></li>
+            <li><a href="tel:+998901234567">+998 90 123 45 67</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <strong>GUL NURI</strong>. Barcha huquqlar himoyalangan.</p>
+        <p>Nafislik va quvonch ulashuvchi gul do‘koni</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop -->
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+
+  <!-- Product Detail Modal -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close" id="closeProductModal" aria-label="Oynani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="product-detail-grid" id="productDetailContent"></div>
+    </div>
+  </div>
+
+  <!-- Registration Modal -->
+  <div class="modal" id="registerModal" role="dialog" aria-modal="true" aria-labelledby="registerModalTitle">
+    <div class="modal-dialog modal-md">
+      <button type="button" class="modal-close" id="closeRegisterModal" aria-label="Ro‘yxatdan o‘tish oynasini yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header-block">
+        <span class="modal-badge"><i class="fa-solid fa-sparkles"></i> GUL NURI A’zoligi</span>
+        <h3 id="registerModalTitle">Ro‘yxatdan o‘tish</h3>
+        <p>Maxsus chegirmalar va yangi kolleksiyalardan birinchi bo‘lib xabardor bo‘ling.</p>
+      </div>
+
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label for="regName">Ism</label>
+          <input type="text" id="regName" name="name" placeholder="Ismingiz va familiyangiz" required />
+          <small class="error-msg" id="regNameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="regPhone">Telefon raqami</label>
+          <input type="tel" id="regPhone" name="phone" placeholder="+998 90 123 45 67" required />
+          <small class="error-msg" id="regPhoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="regEmail">Elektron pochta</label>
+          <input type="email" id="regEmail" name="email" placeholder="siz@example.com" required />
+          <small class="error-msg" id="regEmailError"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="regPassword">Parol</label>
+            <input type="password" id="regPassword" name="password" placeholder="Kamida 6 belgi" required />
+            <small class="error-msg" id="regPasswordError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="regConfirmPassword">Parolni tasdiqlash</label>
+            <input type="password" id="regConfirmPassword" name="confirmPassword" placeholder="Parolni qayta kiriting" required />
+            <small class="error-msg" id="regConfirmPasswordError"></small>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary w-full">
+          <i class="fa-solid fa-user-check"></i>
+          <span>Ro‘yxatdan o‘tishni yakunlash</span>
+        </button>
+
+        <div class="form-success-box hidden" id="registerSuccessBox">
+          <i class="fa-solid fa-circle-check"></i>
+          <span id="registerSuccessText">Tabriklaymiz! Siz GUL NURI foydalanuvchisi sifatida muvaffaqiyatli ro‘yxatdan o‘tdingiz.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div class="cart-drawer-header">
+      <div>
+        <h3 id="cartDrawerTitle"><i class="fa-solid fa-bag-shopping"></i> Savatcha</h3>
+        <span id="cartItemsSummary">0 ta mahsulot</span>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeCartBtn" aria-label="Savatchani yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div class="cart-drawer-body" id="cartItemsContainer"></div>
+
+    <div class="cart-drawer-footer" id="cartDrawerFooter">
+      <div class="cart-total-row">
+        <span>Umumiy narx:</span>
+        <strong id="cartTotalPrice">0 so‘m</strong>
+      </div>
+      <button type="button" class="btn-primary w-full" id="openCheckoutBtn" disabled>
+        <i class="fa-solid fa-credit-card"></i>
+        <span>Buyurtma berish</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle">
+    <div class="modal-dialog modal-md">
+      <button type="button" class="modal-close" id="closeCheckoutModal" aria-label="Buyurtma oynasini yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="modal-header-block">
+        <span class="modal-badge"><i class="fa-solid fa-flower"></i> Buyurtmani rasmiylashtirish</span>
+        <h3 id="checkoutModalTitle">Buyurtma berish</h3>
+        <p>Yetkazib berish ma’lumotlarini kiriting va buyurtmangizni tasdiqlang.</p>
+      </div>
+
+      <div class="checkout-summary-box" id="checkoutSummaryBox"></div>
+
+      <form id="checkoutForm" novalidate>
+        <div class="form-group">
+          <label for="checkoutName">Mijoz ismi</label>
+          <input type="text" id="checkoutName" name="customerName" placeholder="To‘liq ismingiz" required />
+          <small class="error-msg" id="checkoutNameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutPhone">Telefon raqami</label>
+          <input type="tel" id="checkoutPhone" name="customerPhone" placeholder="+998 90 123 45 67" required />
+          <small class="error-msg" id="checkoutPhoneError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutAddress">Yetkazib berish manzili</label>
+          <input type="text" id="checkoutAddress" name="address" placeholder="Shahar, ko‘cha, uy va mo‘ljal" required />
+          <small class="error-msg" id="checkoutAddressError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="checkoutNote">Qo‘shimcha izoh</label>
+          <textarea id="checkoutNote" name="note" rows="3" placeholder="Tabriknoma matni yoki yetkazish vaqti bo‘yicha izoh (ixtiyoriy)"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary w-full">
+          <i class="fa-solid fa-check"></i>
+          <span>Buyurtmani tasdiqlash</span>
+        </button>
+
+        <div class="form-success-box hidden" id="checkoutSuccessBox">
+          <i class="fa-solid fa-circle-check"></i>
+          <span id="checkoutSuccessText">Buyurtmangiz muvaffaqiyatli qabul qilindi! Tez orada operatorimiz bog‘lanadi.</span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
